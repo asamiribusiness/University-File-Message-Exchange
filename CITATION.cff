@@ -11,10 +11,9 @@ abstract: >
   interface and standalone Windows installers built with jpackage.
 
 authors:
-  - family-names: "[Your Last Name]"
-    given-names: "[Your First Name]"
+  - family-names: "Amiri"
+    given-names: "Ahmad Shafiq Amiri"
     affiliation: "Gharjistan University (Private), Faculty of Computer Science"
-    orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"   # or delete this line
 
 version: 1.0.0
 date-released: "2026-12-22"
