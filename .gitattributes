@@ -1,0 +1,17 @@
+# Auto-detect text files and normalise to LF on commit, native on checkout
+* text=auto
+
+# Windows-only scripts: keep CRLF so cmd/PowerShell behave
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+
+# Binary assets: never touch
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.exe  binary
+*.jar  binary
+*.zip  binary
+*.pdf  binary
