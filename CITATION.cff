@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+
+title: "Gharjistan University LAN Messaging and File Exchange System"
+abstract: >
+  A lightweight Client/Server LAN messaging and file-exchange system built
+  with Java 17, Swing, and TCP sockets for Gharjistan University's internal
+  network. Supports broadcast, private, and server-directed messaging and
+  file transfer up to 100 MB, with a fully Dari (right-to-left) user
+  interface and standalone Windows installers built with jpackage.
+
+authors:
+  - family-names: "[Your Last Name]"
+    given-names: "[Your First Name]"
+    affiliation: "Gharjistan University (Private), Faculty of Computer Science"
+    orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"   # or delete this line
+
+version: 1.0.0
+date-released: "2026-12-22"
+url: "https://github.com/[USERNAME]/UniversityMessagingApp"
+license: MIT
+keywords:
+  - java
+  - socket
+  - lan
+  - messaging
+  - file-transfer
+  - university
+  - afghanistan
