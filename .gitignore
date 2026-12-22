@@ -1,0 +1,49 @@
+# ---------- Maven / Build output ----------
+target/
+build/
+dist/
+out/
+classes/
+*.class
+*.jar
+*.war
+*.ear
+
+# ---------- NetBeans ----------
+nbproject/private/
+nbbuild/
+nbdist/
+nbproject/Makefile-*.mk
+nbproject/genfiles.properties
+.netbeans_automatic_build
+.netbeans_update_resources
+
+# ---------- IntelliJ IDEA ----------
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ---------- VS Code ----------
+.vscode/
+
+# ---------- Eclipse ----------
+.settings/
+.project
+.classpath
+
+# ---------- Application runtime output ----------
+server_files/
+downloads/
+*.log
+
+# ---------- OS noise ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Installer artifacts ----------
+*.exe
+*.msi
+*.dmg
+*.deb
